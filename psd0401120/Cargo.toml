@@ -1,0 +1,9 @@
+[package]
+name = "psd0401120"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+embedded-hal.workspace = true
+thiserror.workspace = true
